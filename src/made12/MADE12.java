@@ -1,0 +1,38 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+
+package made12;
+import java.util.Scanner;
+/**
+ *
+ * @author Admin
+ */
+public class MADE12 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+        // TODO code application logic here
+        Scanner sc = new Scanner (System .in);
+       int[][] Asientos = new int[3][4];
+       System.out.println("ingrese fila ");
+       int fila = sc.nextInt();
+       System.out.println("ingrese columna");
+       int columna = sc.nextInt();
+       System.out.println("sillas ocupadas");
+       Asientos[fila][columna]= 1;
+       for(int i = 0 ; i < 3; i++){
+       for(int j = 0 ; j < 4; j++){
+       System.out.print(Asientos[i][j]+" ");
+       
+       }
+       System.out.println ();
+      
+       
+       }
+    }
+    
+}
